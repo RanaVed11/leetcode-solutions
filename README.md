@@ -762,6 +762,7 @@ This repository contains my daily LeetCode solutions.
 | [0200-number-of-islands](https://github.com/RanaVed11/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/RanaVed11/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Graph Theory
 |  |
@@ -771,6 +772,7 @@ This repository contains my daily LeetCode solutions.
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/RanaVed11/leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/RanaVed11/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [2076-process-restricted-friend-requests](https://github.com/RanaVed11/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Shortest Path
 |  |
 | ------- |
