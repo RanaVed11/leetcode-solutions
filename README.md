@@ -86,6 +86,7 @@ This repository contains my daily LeetCode solutions.
 | [0735-asteroid-collision](https://github.com/RanaVed11/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/RanaVed11/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/RanaVed11/leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RanaVed11/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0994-rotting-oranges](https://github.com/RanaVed11/leetcode-solutions/tree/master/0994-rotting-oranges) |
@@ -298,6 +299,7 @@ This repository contains my daily LeetCode solutions.
 | [0204-count-primes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/RanaVed11/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0920-number-of-music-playlists](https://github.com/RanaVed11/leetcode-solutions/tree/master/0920-number-of-music-playlists) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -630,6 +632,7 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/RanaVed11/leetcode-solutions/tree/master/0149-max-points-on-a-line) |
+| [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 ## Recursion
 |  |
@@ -881,4 +884,8 @@ This repository contains my daily LeetCode solutions.
 | ------- |
 | [0204-count-primes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0204-count-primes) |
 | [2523-closest-prime-numbers-in-range](https://github.com/RanaVed11/leetcode-solutions/tree/master/2523-closest-prime-numbers-in-range) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
