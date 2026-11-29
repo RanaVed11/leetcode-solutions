@@ -297,6 +297,7 @@ This repository contains my daily LeetCode solutions.
 | [0172-factorial-trailing-zeroes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0223-rectangle-area) |
 | [0279-perfect-squares](https://github.com/RanaVed11/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
@@ -632,6 +633,7 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/RanaVed11/leetcode-solutions/tree/master/0149-max-points-on-a-line) |
+| [0223-rectangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0223-rectangle-area) |
 | [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 ## Recursion
