@@ -82,6 +82,7 @@ This repository contains my daily LeetCode solutions.
 | [0560-subarray-sum-equals-k](https://github.com/RanaVed11/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/RanaVed11/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/RanaVed11/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/RanaVed11/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/RanaVed11/leetcode-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0735-asteroid-collision](https://github.com/RanaVed11/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/RanaVed11/leetcode-solutions/tree/master/0739-daily-temperatures) |
@@ -463,6 +464,7 @@ This repository contains my daily LeetCode solutions.
 | [0352-data-stream-as-disjoint-intervals](https://github.com/RanaVed11/leetcode-solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RanaVed11/leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/RanaVed11/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/RanaVed11/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0763-partition-labels](https://github.com/RanaVed11/leetcode-solutions/tree/master/0763-partition-labels) |
 | [1207-unique-number-of-occurrences](https://github.com/RanaVed11/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/RanaVed11/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -514,6 +516,7 @@ This repository contains my daily LeetCode solutions.
 | [0435-non-overlapping-intervals](https://github.com/RanaVed11/leetcode-solutions/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/RanaVed11/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0502-ipo](https://github.com/RanaVed11/leetcode-solutions/tree/master/0502-ipo) |
+| [0645-set-mismatch](https://github.com/RanaVed11/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1268-search-suggestions-system](https://github.com/RanaVed11/leetcode-solutions/tree/master/1268-search-suggestions-system) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/RanaVed11/leetcode-solutions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -600,6 +603,7 @@ This repository contains my daily LeetCode solutions.
 | [0201-bitwise-and-of-numbers-range](https://github.com/RanaVed11/leetcode-solutions/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0287-find-the-duplicate-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/RanaVed11/leetcode-solutions/tree/master/0338-counting-bits) |
+| [0645-set-mismatch](https://github.com/RanaVed11/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/RanaVed11/leetcode-solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/RanaVed11/leetcode-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/RanaVed11/leetcode-solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
