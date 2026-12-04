@@ -958,6 +958,7 @@ This repository contains my daily LeetCode solutions.
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Number Theory
