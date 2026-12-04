@@ -978,4 +978,8 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/RanaVed11/leetcode-solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
