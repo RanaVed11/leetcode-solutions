@@ -96,6 +96,7 @@ This repository contains my daily LeetCode solutions.
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0912-sort-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RanaVed11/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0932-beautiful-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0932-beautiful-array) |
 | [0994-rotting-oranges](https://github.com/RanaVed11/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1032-stream-of-characters](https://github.com/RanaVed11/leetcode-solutions/tree/master/1032-stream-of-characters) |
@@ -151,6 +152,7 @@ This repository contains my daily LeetCode solutions.
 | [0347-top-k-frequent-elements](https://github.com/RanaVed11/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RanaVed11/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [0932-beautiful-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0932-beautiful-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -333,6 +335,7 @@ This repository contains my daily LeetCode solutions.
 | [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0920-number-of-music-playlists](https://github.com/RanaVed11/leetcode-solutions/tree/master/0920-number-of-music-playlists) |
+| [0932-beautiful-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0932-beautiful-array) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1201-ugly-number-iii) |
