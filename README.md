@@ -404,6 +404,7 @@ This repository contains my daily LeetCode solutions.
 | [1202-smallest-string-with-swaps](https://github.com/RanaVed11/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1268-search-suggestions-system](https://github.com/RanaVed11/leetcode-solutions/tree/master/1268-search-suggestions-system) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RanaVed11/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/RanaVed11/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/RanaVed11/leetcode-solutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -1065,14 +1066,17 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/RanaVed11/leetcode-solutions/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## String Matching
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/RanaVed11/leetcode-solutions/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Hash Function
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/RanaVed11/leetcode-solutions/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Manacher
 |  |
 | ------- |
@@ -1081,8 +1085,10 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/RanaVed11/leetcode-solutions/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/RanaVed11/leetcode-solutions/tree/master/0214-shortest-palindrome) |
+| [1392-longest-happy-prefix](https://github.com/RanaVed11/leetcode-solutions/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
