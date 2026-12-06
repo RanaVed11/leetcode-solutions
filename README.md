@@ -101,6 +101,7 @@ This repository contains my daily LeetCode solutions.
 | [0912-sort-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/RanaVed11/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0932-beautiful-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0932-beautiful-array) |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [0994-rotting-oranges](https://github.com/RanaVed11/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1032-stream-of-characters](https://github.com/RanaVed11/leetcode-solutions/tree/master/1032-stream-of-characters) |
@@ -345,6 +346,7 @@ This repository contains my daily LeetCode solutions.
 | [0883-projection-area-of-3d-shapes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0920-number-of-music-playlists](https://github.com/RanaVed11/leetcode-solutions/tree/master/0920-number-of-music-playlists) |
 | [0932-beautiful-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0932-beautiful-array) |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -527,6 +529,7 @@ This repository contains my daily LeetCode solutions.
 | [0560-subarray-sum-equals-k](https://github.com/RanaVed11/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/RanaVed11/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0763-partition-labels](https://github.com/RanaVed11/leetcode-solutions/tree/master/0763-partition-labels) |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [1202-smallest-string-with-swaps](https://github.com/RanaVed11/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/RanaVed11/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/RanaVed11/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -889,6 +892,7 @@ This repository contains my daily LeetCode solutions.
 | [0352-data-stream-as-disjoint-intervals](https://github.com/RanaVed11/leetcode-solutions/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [1202-smallest-string-with-swaps](https://github.com/RanaVed11/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/RanaVed11/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -996,6 +1000,7 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0204-count-primes) |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [1201-ugly-number-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [2523-closest-prime-numbers-in-range](https://github.com/RanaVed11/leetcode-solutions/tree/master/2523-closest-prime-numbers-in-range) |
 ## Primality Test
@@ -1109,4 +1114,8 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [2223-sum-of-scores-of-built-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/2223-sum-of-scores-of-built-strings) |
+## Prime Factorization
+|  |
+| ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
 <!---LeetCode Topics End-->
