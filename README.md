@@ -306,6 +306,7 @@ This repository contains my daily LeetCode solutions.
 | [1032-stream-of-characters](https://github.com/RanaVed11/leetcode-solutions/tree/master/1032-stream-of-characters) |
 | [1357-apply-discount-every-n-orders](https://github.com/RanaVed11/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2336-smallest-number-in-infinite-set](https://github.com/RanaVed11/leetcode-solutions/tree/master/2336-smallest-number-in-infinite-set) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/RanaVed11/leetcode-solutions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Binary Tree
 |  |
 | ------- |
@@ -642,6 +643,7 @@ This repository contains my daily LeetCode solutions.
 | [2336-smallest-number-in-infinite-set](https://github.com/RanaVed11/leetcode-solutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/RanaVed11/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/RanaVed11/leetcode-solutions/tree/master/2542-maximum-subsequence-score) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/RanaVed11/leetcode-solutions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RanaVed11/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quickselect
@@ -945,6 +947,7 @@ This repository contains my daily LeetCode solutions.
 | [2076-process-restricted-friend-requests](https://github.com/RanaVed11/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/RanaVed11/leetcode-solutions/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/RanaVed11/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/RanaVed11/leetcode-solutions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 | [2685-count-the-number-of-complete-components](https://github.com/RanaVed11/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Shortest Path
 |  |
@@ -952,6 +955,7 @@ This repository contains my daily LeetCode solutions.
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/RanaVed11/leetcode-solutions/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
+| [2642-design-graph-with-shortest-path-calculator](https://github.com/RanaVed11/leetcode-solutions/tree/master/2642-design-graph-with-shortest-path-calculator) |
 ## Interactive
 |  |
 | ------- |
