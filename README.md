@@ -271,6 +271,7 @@ This repository contains my daily LeetCode solutions.
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/RanaVed11/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/RanaVed11/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0815-bus-routes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0815-bus-routes) |
 | [0841-keys-and-rooms](https://github.com/RanaVed11/leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -633,6 +634,7 @@ This repository contains my daily LeetCode solutions.
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/RanaVed11/leetcode-solutions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0502-ipo](https://github.com/RanaVed11/leetcode-solutions/tree/master/0502-ipo) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/RanaVed11/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1268-search-suggestions-system](https://github.com/RanaVed11/leetcode-solutions/tree/master/1268-search-suggestions-system) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -817,6 +819,7 @@ This repository contains my daily LeetCode solutions.
 | [0463-island-perimeter](https://github.com/RanaVed11/leetcode-solutions/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/RanaVed11/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/RanaVed11/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/RanaVed11/leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/RanaVed11/leetcode-solutions/tree/master/0872-leaf-similar-trees) |
@@ -931,6 +934,7 @@ This repository contains my daily LeetCode solutions.
 | [0207-course-schedule](https://github.com/RanaVed11/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/RanaVed11/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/RanaVed11/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/RanaVed11/leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/RanaVed11/leetcode-solutions/tree/master/1129-shortest-path-with-alternating-colors) |
@@ -944,6 +948,7 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/RanaVed11/leetcode-solutions/tree/master/0399-evaluate-division) |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 ## Interactive
 |  |
 | ------- |
@@ -1154,4 +1159,8 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0952-largest-component-size-by-common-factor](https://github.com/RanaVed11/leetcode-solutions/tree/master/0952-largest-component-size-by-common-factor) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/RanaVed11/leetcode-solutions/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
