@@ -131,6 +131,7 @@ This repository contains my daily LeetCode solutions.
 | [1887-reduction-operations-to-make-the-array-elements-equal](https://github.com/RanaVed11/leetcode-solutions/tree/master/1887-reduction-operations-to-make-the-array-elements-equal) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/RanaVed11/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/RanaVed11/leetcode-solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1992-find-all-groups-of-farmland](https://github.com/RanaVed11/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RanaVed11/leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RanaVed11/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/RanaVed11/leetcode-solutions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -295,6 +296,7 @@ This repository contains my daily LeetCode solutions.
 | [1765-map-of-highest-peak](https://github.com/RanaVed11/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/RanaVed11/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RanaVed11/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/RanaVed11/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/RanaVed11/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/RanaVed11/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -597,6 +599,7 @@ This repository contains my daily LeetCode solutions.
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/RanaVed11/leetcode-solutions/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1765-map-of-highest-peak](https://github.com/RanaVed11/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/RanaVed11/leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [1992-find-all-groups-of-farmland](https://github.com/RanaVed11/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RanaVed11/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2352-equal-row-and-column-pairs](https://github.com/RanaVed11/leetcode-solutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -847,6 +850,7 @@ This repository contains my daily LeetCode solutions.
 | [1448-count-good-nodes-in-binary-tree](https://github.com/RanaVed11/leetcode-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/RanaVed11/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RanaVed11/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+| [1992-find-all-groups-of-farmland](https://github.com/RanaVed11/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/RanaVed11/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/RanaVed11/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Sliding Window
