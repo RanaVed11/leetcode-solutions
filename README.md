@@ -223,6 +223,7 @@ This repository contains my daily LeetCode solutions.
 | [1510-stone-game-iv](https://github.com/RanaVed11/leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/RanaVed11/leetcode-solutions/tree/master/1563-stone-game-v) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/RanaVed11/leetcode-solutions/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/RanaVed11/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RanaVed11/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -451,6 +452,7 @@ This repository contains my daily LeetCode solutions.
 | [1768-merge-strings-alternately](https://github.com/RanaVed11/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/RanaVed11/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/RanaVed11/leetcode-solutions/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2390-removing-stars-from-a-string](https://github.com/RanaVed11/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/RanaVed11/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
