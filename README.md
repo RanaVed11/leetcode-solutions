@@ -20,6 +20,7 @@ This repository contains my daily LeetCode solutions.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RanaVed11/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/RanaVed11/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/RanaVed11/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/RanaVed11/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/RanaVed11/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/RanaVed11/leetcode-solutions/tree/master/0042-trapping-rain-water) |
@@ -552,6 +553,7 @@ This repository contains my daily LeetCode solutions.
 | [0003-longest-substring-without-repeating-characters](https://github.com/RanaVed11/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/RanaVed11/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/RanaVed11/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/RanaVed11/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
@@ -602,6 +604,7 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RanaVed11/leetcode-solutions/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/RanaVed11/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/RanaVed11/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/RanaVed11/leetcode-solutions/tree/master/0063-unique-paths-ii) |
@@ -829,6 +832,7 @@ This repository contains my daily LeetCode solutions.
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/RanaVed11/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/RanaVed11/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/RanaVed11/leetcode-solutions/tree/master/0051-n-queens) |
@@ -1263,4 +1267,12 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RanaVed11/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
