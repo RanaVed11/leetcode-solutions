@@ -416,6 +416,7 @@ This repository contains my daily LeetCode solutions.
 | [0020-valid-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RanaVed11/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0038-count-and-say](https://github.com/RanaVed11/leetcode-solutions/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/RanaVed11/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/RanaVed11/leetcode-solutions/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/RanaVed11/leetcode-solutions/tree/master/0072-edit-distance) |
