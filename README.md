@@ -379,6 +379,7 @@ This repository contains my daily LeetCode solutions.
 | [0204-count-primes](https://github.com/RanaVed11/leetcode-solutions/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0223-rectangle-area) |
 | [0279-perfect-squares](https://github.com/RanaVed11/leetcode-solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/RanaVed11/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/RanaVed11/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/RanaVed11/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [0812-largest-triangle-area](https://github.com/RanaVed11/leetcode-solutions/tree/master/0812-largest-triangle-area) |
@@ -1277,4 +1278,8 @@ This repository contains my daily LeetCode solutions.
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/RanaVed11/leetcode-solutions/tree/master/0037-sudoku-solver) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RanaVed11/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
