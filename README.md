@@ -157,6 +157,7 @@ This repository contains my daily LeetCode solutions.
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RanaVed11/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/RanaVed11/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RanaVed11/leetcode-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RanaVed11/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -910,6 +911,7 @@ This repository contains my daily LeetCode solutions.
 | [1004-max-consecutive-ones-iii](https://github.com/RanaVed11/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1732-find-the-highest-altitude](https://github.com/RanaVed11/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/RanaVed11/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RanaVed11/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Database
 |  |
 | ------- |
