@@ -1011,6 +1011,7 @@ This repository contains my daily LeetCode solutions.
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/RanaVed11/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/RanaVed11/leetcode-solutions/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1584-min-cost-to-connect-all-points](https://github.com/RanaVed11/leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/RanaVed11/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/RanaVed11/leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/RanaVed11/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2203-minimum-weighted-subgraph-with-the-required-paths](https://github.com/RanaVed11/leetcode-solutions/tree/master/2203-minimum-weighted-subgraph-with-the-required-paths) |
